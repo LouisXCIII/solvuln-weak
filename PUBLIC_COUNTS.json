@@ -23,31 +23,32 @@
    "UnusedReturn_pos": 9879
   },
   "val": {
-   "AccessControl_neg": 783,
-   "AccessControl_pos": 196,
-   "CallToUnknown_neg": 630,
-   "CallToUnknown_pos": 508,
+   "AccessControl_neg": 758,
+   "AccessControl_pos": 189,
+   "CallToUnknown_neg": 607,
+   "CallToUnknown_pos": 507,
    "DoSGas_neg": 1957,
    "DoSGas_pos": 683,
-   "DoS_neg": 1076,
-   "DoS_pos": 402,
-   "IntegerOU_neg": 1411,
-   "IntegerOU_pos": 2438,
-   "Reentrancy_neg": 452,
-   "Reentrancy_pos": 983,
-   "TOD_neg": 280,
-   "TOD_pos": 159,
-   "Timestamp_neg": 1720,
-   "Timestamp_pos": 427,
+   "DoS_neg": 1044,
+   "DoS_pos": 394,
+   "IntegerOU_neg": 1369,
+   "IntegerOU_pos": 2435,
+   "Reentrancy_neg": 420,
+   "Reentrancy_pos": 981,
+   "TOD_neg": 248,
+   "TOD_pos": 147,
+   "Timestamp_neg": 1667,
+   "Timestamp_pos": 419,
    "UncheckedCall_neg": 594,
    "UncheckedCall_pos": 112,
-   "UnusedReturn_neg": 2206,
-   "UnusedReturn_pos": 2785
+   "UnusedReturn_neg": 2180,
+   "UnusedReturn_pos": 2757
   }
  },
  "rows": {
   "excluded_zellic_train": 1851,
   "train": 689214,
-  "val": 36791
+  "val": 36457,
+  "withheld_eval_gold_val": 334
  }
 }
