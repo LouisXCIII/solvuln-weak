@@ -1,0 +1,183 @@
+{
+ "evalg_strength": {
+  "J>=0.7": 4752,
+  "J>=0.9": 38368,
+  "J>=0.5": 1053,
+  "ws_equal": 106
+ },
+ "evalg_fanout_top": [
+  [
+   "evg:fb145feacb4d68ed",
+   20757
+  ],
+  [
+   "evg:e025fa03eb78f958",
+   19312
+  ],
+  [
+   "evg:f6bad00ce6a8c53c",
+   19078
+  ],
+  [
+   "evg:e9cb8c9c1e5336ec",
+   18938
+  ],
+  [
+   "evg:4dbcc36f1ccd4955",
+   18415
+  ],
+  [
+   "evg:c4d5a98c23c05035",
+   18107
+  ],
+  [
+   "evg:a8e107862036b4ef",
+   17993
+  ],
+  [
+   "evg:429c4239a7ba479f",
+   16604
+  ],
+  [
+   "evg:f3cd5ff31227ae41",
+   14452
+  ],
+  [
+   "evg:a32465ab1ba486fc",
+   13754
+  ]
+ ],
+ "evalg_fanout_gt1000": 179,
+ "counts": {
+  "cell_off_pos|IntegerOU": 11,
+  "cell_off_pos|TOD": 4363,
+  "cell_off_pos|UnusedReturn": 38762,
+  "evalcell_dropped_fn_in_train_neg|AccessControl": 17,
+  "evalcell_dropped_fn_in_train_neg|CallToUnknown": 14,
+  "evalcell_dropped_fn_in_train_neg|DoS": 22,
+  "evalcell_dropped_fn_in_train_neg|IntegerOU": 45,
+  "evalcell_dropped_fn_in_train_neg|Reentrancy": 22,
+  "evalcell_dropped_fn_in_train_neg|TOD": 8,
+  "evalcell_dropped_fn_in_train_neg|Timestamp": 19,
+  "evalcell_dropped_fn_in_train_neg|UnusedReturn": 25,
+  "evalcell_dropped_fn_in_train_pos|AccessControl": 3,
+  "evalcell_dropped_fn_in_train_pos|CallToUnknown": 2,
+  "evalcell_dropped_fn_in_train_pos|DoS": 1,
+  "evalcell_dropped_fn_in_train_pos|IntegerOU": 4,
+  "evalcell_dropped_fn_in_train_pos|TOD": 30,
+  "evalcell_dropped_fn_in_train_pos|Timestamp": 4,
+  "evalcell_dropped_fn_in_train_pos|UnusedReturn": 25,
+  "evalcell_weakJ_flag|AccessControl": 5,
+  "evalcell_weakJ_flag|CallToUnknown": 4,
+  "evalcell_weakJ_flag|DoS": 4,
+  "evalcell_weakJ_flag|IntegerOU": 8,
+  "evalcell_weakJ_flag|Reentrancy": 6,
+  "evalcell_weakJ_flag|TOD": 7,
+  "evalcell_weakJ_flag|Timestamp": 12,
+  "evalcell_weakJ_flag|UnusedReturn": 7,
+  "evalclone_dropped_neg|AccessControl": 1733,
+  "evalclone_dropped_neg|CallToUnknown": 1856,
+  "evalclone_dropped_neg|DoS": 1663,
+  "evalclone_dropped_neg|DoSGas": 1551,
+  "evalclone_dropped_neg|IntegerOU": 1303,
+  "evalclone_dropped_neg|Reentrancy": 1723,
+  "evalclone_dropped_neg|TOD": 75,
+  "evalclone_dropped_neg|Timestamp": 1800,
+  "evalclone_dropped_neg|UncheckedCall": 1712,
+  "evalclone_dropped_neg|UnusedReturn": 141,
+  "evalclone_dropped_pos|AccessControl": 6,
+  "evalclone_dropped_pos|CallToUnknown": 128,
+  "evalclone_dropped_pos|DoS": 76,
+  "evalclone_dropped_pos|DoSGas": 188,
+  "evalclone_dropped_pos|IntegerOU": 902,
+  "evalclone_dropped_pos|Reentrancy": 16,
+  "evalclone_dropped_pos|TOD": 17,
+  "evalclone_dropped_pos|Timestamp": 36,
+  "evalclone_dropped_pos|UncheckedCall": 27,
+  "evalclone_dropped_pos|UnusedReturn": 91,
+  "new_row_no_edges|ctu_aec": 2205,
+  "new_row_no_edges|eval_gold_v2_1216": 50,
+  "new_row_no_edges|s7_safe_pick_v1": 10,
+  "new_row_no_edges|s7_safe_smartscan": 1303,
+  "new_row_no_edges|topup_zellic_d4_TOD": 27,
+  "row_id_rewritten|dup": 1629,
+  "s7_w_unmeasured_flag|IntegerOU": 3731,
+  "s7_w_unmeasured_flag|Timestamp": 909,
+  "train_dropped_content_in_val|ctu_aec": 0,
+  "train_dropped_content_in_val|s7_safe_pick_v1": 0,
+  "train_dropped_content_in_val|s7_safe_smartscan": 0,
+  "train_dropped_evalclone|contest": 0,
+  "train_dropped_evalclone|corpus": 0,
+  "train_dropped_evalclone|slither_new": 0
+ },
+ "eval_cells": {
+  "IntegerOU": [
+   3,
+   42
+  ],
+  "DoS": [
+   8,
+   32
+  ],
+  "Reentrancy": [
+   2,
+   32
+  ],
+  "CallToUnknown": [
+   1,
+   23
+  ],
+  "DoSGas": [
+   0,
+   0
+  ],
+  "UncheckedCall": [
+   0,
+   0
+  ],
+  "TOD": [
+   12,
+   32
+  ],
+  "Timestamp": [
+   8,
+   53
+  ],
+  "UnusedReturn": [
+   28,
+   26
+  ],
+  "AccessControl": [
+   7,
+   25
+  ]
+ },
+ "eligible_classes": [
+  "TOD",
+  "UnusedReturn"
+ ],
+ "low_negative_cells_under_20pct": {
+  "IntegerOU": {},
+  "DoS": {},
+  "Reentrancy": {},
+  "CallToUnknown": {},
+  "DoSGas": {},
+  "UncheckedCall": {
+   "corpus|MishandledException": [
+    30.81,
+    217.09
+   ]
+  },
+  "TOD": {},
+  "Timestamp": {},
+  "UnusedReturn": {
+   "corpus|CallToUnknown": [
+    1.95,
+    87.27
+   ]
+  },
+  "AccessControl": {}
+ },
+ "n_train": 691065,
+ "n_val": 36791
+}

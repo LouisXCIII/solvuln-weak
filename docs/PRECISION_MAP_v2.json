@@ -1,0 +1,384 @@
+{
+ "classes": [
+  "IntegerOU",
+  "DoS",
+  "Reentrancy",
+  "CallToUnknown",
+  "DoSGas",
+  "UncheckedCall",
+  "TOD",
+  "Timestamp",
+  "UnusedReturn",
+  "AccessControl"
+ ],
+ "unchecked_id": 331,
+ "assembly_id": 4456,
+ "modern_bands": [
+  "0.8"
+ ],
+ "rule": "w = 2p-1 if p>0.5; p in [0.3,0.5] -> w_weak = p; p<0.3 or unmeasured -> 0 (masked)",
+ "deferred": [
+  "\u00a77 hard negatives (v2.1)",
+  "fix 6 cleanlab pass"
+ ],
+ "entries": [
+  {
+   "cls": "IntegerOU",
+   "source": "def_weak",
+   "era": "*",
+   "p": 0.015,
+   "n": 68,
+   "basis": "audit \u00a71 rule hits 1/68 (2026-12-21)",
+   "flags": [
+    "kills_positive"
+   ]
+  },
+  {
+   "cls": "IntegerOU",
+   "source": "definition",
+   "era": "*",
+   "p": 0.015,
+   "n": 68,
+   "basis": "same rule family as def_weak",
+   "flags": [
+    "kills_positive"
+   ]
+  },
+  {
+   "cls": "IntegerOU",
+   "source": "bccc_folder",
+   "era": "*",
+   "p": 0.23,
+   "n": 100,
+   "basis": "old weak audit 2026-12-09",
+   "flags": [
+    "kills_positive"
+   ]
+  },
+  {
+   "cls": "IntegerOU",
+   "source": "clone_detector",
+   "era": "*",
+   "p": 0.23,
+   "n": 100,
+   "basis": "BCCC=VOLCANO clones; old audit",
+   "flags": [
+    "kills_positive"
+   ]
+  },
+  {
+   "cls": "UnusedReturn",
+   "source": "def_weak",
+   "era": "old",
+   "p": 0.85,
+   "n": 100,
+   "basis": "audit \u00a71 measured 0.85-0.91 (under-confident)",
+   "flags": []
+  },
+  {
+   "cls": "UnusedReturn",
+   "source": "def_weak",
+   "era": "modern",
+   "p": 0.91,
+   "n": 50,
+   "basis": "rules_v13 fresh",
+   "flags": []
+  },
+  {
+   "cls": "UnusedReturn",
+   "source": "tool_slither",
+   "era": "old",
+   "p": 0.85,
+   "n": 100,
+   "basis": "class measurement (no per-tool fresh sample)",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "UnusedReturn",
+   "source": "tool_slither",
+   "era": "modern",
+   "p": 0.91,
+   "n": 50,
+   "basis": "rules_v13 fresh",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "UnusedReturn",
+   "source": "consensus",
+   "era": "old",
+   "p": 0.85,
+   "n": 100,
+   "basis": "class measurement",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "UnusedReturn",
+   "source": "consensus",
+   "era": "modern",
+   "p": 0.91,
+   "n": 50,
+   "basis": "rules_v13 fresh",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "UncheckedCall",
+   "source": "definition",
+   "era": "*",
+   "p": 0.99,
+   "n": 100,
+   "basis": "definition-based audit 2026-12-09 (call rule 99%)",
+   "flags": [
+    "single_era_measurement"
+   ]
+  },
+  {
+   "cls": "UncheckedCall",
+   "source": "def_weak",
+   "era": "*",
+   "p": 0.99,
+   "n": 100,
+   "basis": "definition-based audit 2026-12-09",
+   "flags": [
+    "single_era_measurement"
+   ]
+  },
+  {
+   "cls": "TOD",
+   "source": "def_weak",
+   "era": "old",
+   "p": 0.45,
+   "n": 100,
+   "basis": "old weak audit 0.45",
+   "flags": []
+  },
+  {
+   "cls": "TOD",
+   "source": "def_weak",
+   "era": "modern",
+   "p": 0.5,
+   "n": 50,
+   "basis": "rules_v13 fresh TOD_T1 0.50",
+   "flags": []
+  },
+  {
+   "cls": "TOD",
+   "source": "definition",
+   "era": "old",
+   "p": 0.45,
+   "n": 100,
+   "basis": "old weak audit",
+   "flags": []
+  },
+  {
+   "cls": "TOD",
+   "source": "definition",
+   "era": "modern",
+   "p": 0.5,
+   "n": 50,
+   "basis": "rules_v13 fresh",
+   "flags": []
+  },
+  {
+   "cls": "TOD",
+   "source": "rule_v10",
+   "era": "*",
+   "p": 0.5,
+   "n": 50,
+   "basis": "rule_v10 measured 0.50 (audit \u00a71, replaces 1.0)",
+   "flags": []
+  },
+  {
+   "cls": "Timestamp",
+   "source": "def_weak",
+   "era": "old",
+   "p": 0.05,
+   "n": 91,
+   "basis": "trainset positives 1/91",
+   "flags": [
+    "kills_positive"
+   ]
+  },
+  {
+   "cls": "Timestamp",
+   "source": "definition",
+   "era": "old",
+   "p": 0.05,
+   "n": 91,
+   "basis": "trainset positives",
+   "flags": [
+    "kills_positive"
+   ]
+  },
+  {
+   "cls": "Timestamp",
+   "source": "def_weak",
+   "era": "modern",
+   "p": 0.32,
+   "n": 50,
+   "basis": "wave-5 rules 0.32",
+   "flags": []
+  },
+  {
+   "cls": "Timestamp",
+   "source": "definition",
+   "era": "modern",
+   "p": 0.32,
+   "n": 50,
+   "basis": "wave-5 rules",
+   "flags": []
+  },
+  {
+   "cls": "CallToUnknown",
+   "source": "aec_agent_gold",
+   "era": "*",
+   "p": 0.95,
+   "n": 313,
+   "basis": "aec two-rater adjudication; regrade-v2 protocol consistency 0.943",
+   "flags": []
+  },
+  {
+   "cls": "CallToUnknown",
+   "source": "aec_guard_mutant",
+   "era": "*",
+   "p": 0.0,
+   "n": 0,
+   "basis": "user decision: mutants out of the main train",
+   "flags": [
+    "user_removal",
+    "was_in_train"
+   ]
+  },
+  {
+   "cls": "DoSGas",
+   "source": "*",
+   "era": "*",
+   "p": 0.14,
+   "n": 50,
+   "basis": "v2.1: DoS-family lowest measured (rules_v13 DoS 0.14); no DoSGas sample",
+   "flags": [
+    "no_measurement_proxy",
+    "formal_review"
+   ]
+  },
+  {
+   "cls": "AccessControl",
+   "source": "*",
+   "era": "old",
+   "p": 0.43,
+   "n": 100,
+   "basis": "v2.1: old weak audit 0.43",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "AccessControl",
+   "source": "*",
+   "era": "modern",
+   "p": 0.16,
+   "n": 19,
+   "basis": "v2.1: rules v13 fresh 3/19",
+   "flags": [
+    "class_level",
+    "small_n"
+   ]
+  },
+  {
+   "cls": "DoS",
+   "source": "*",
+   "era": "*",
+   "p": 0.14,
+   "n": 50,
+   "basis": "v2.1: rules_v13 fresh",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "Reentrancy",
+   "source": "*",
+   "era": "*",
+   "p": 0.06,
+   "n": 50,
+   "basis": "v2.1: rules v10/v13 fresh 0.06",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "CallToUnknown",
+   "source": "*",
+   "era": "*",
+   "p": 0.21,
+   "n": 50,
+   "basis": "v2.1: CTU legacy weak A4.1 delegatecall 0.21",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "IntegerOU",
+   "source": "*",
+   "era": "*",
+   "p": 0.015,
+   "n": 68,
+   "basis": "v2.1: class minimum (rule hits 1/68)",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "TOD",
+   "source": "*",
+   "era": "*",
+   "p": 0.34,
+   "n": 53,
+   "basis": "v2.1: trainset positives 18/53",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "Timestamp",
+   "source": "*",
+   "era": "*",
+   "p": 0.05,
+   "n": 91,
+   "basis": "v2.1: trainset positives 1/91",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "UnusedReturn",
+   "source": "*",
+   "era": "*",
+   "p": 0.85,
+   "n": 100,
+   "basis": "v2.1: class measurement 0.85",
+   "flags": [
+    "class_level"
+   ]
+  },
+  {
+   "cls": "UncheckedCall",
+   "source": "*",
+   "era": "*",
+   "p": 0.99,
+   "n": 100,
+   "basis": "v2.1: class only measurement (call 99%)",
+   "flags": [
+    "class_level",
+    "single_measurement"
+   ]
+  }
+ ]
+}

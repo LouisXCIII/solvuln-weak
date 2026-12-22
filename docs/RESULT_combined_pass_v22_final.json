@@ -1,0 +1,277 @@
+{
+ "build": "pick_by_class/release_weak_v2",
+ "fail": [],
+ "splits": {
+  "train": {
+   "classes": {
+    "AccessControl": {
+     "auc_anchor": 0.636,
+     "auc_src": 0.564,
+     "counts": {
+      "s+": 45,
+      "s-": 0,
+      "w+": 5077,
+      "w-": 672969
+     },
+     "max_pos_w": 0.43,
+     "pos_in_no_neg_groups": 1.9
+    },
+    "CallToUnknown": {
+     "auc_anchor": 0.85,
+     "auc_src": 0.994,
+     "counts": {
+      "s+": 2817,
+      "s-": 2401,
+      "w+": 0,
+      "w-": 676770
+     },
+     "max_pos_w": 0.95,
+     "pos_in_no_neg_groups": 0.0
+    },
+    "DoS": {
+     "auc_anchor": 0.704,
+     "auc_src": 0.552,
+     "counts": {
+      "s+": 139,
+      "s-": 0,
+      "w+": 19747,
+      "w-": 658205
+     },
+     "max_pos_w": 0.14,
+     "pos_in_no_neg_groups": 7.2
+    },
+    "DoSGas": {
+     "auc_anchor": 0.745,
+     "auc_src": 0.754,
+     "counts": {
+      "s+": 46,
+      "s-": 0,
+      "w+": 33322,
+      "w-": 644723
+     },
+     "max_pos_w": 0.14,
+     "pos_in_no_neg_groups": 8.0
+    },
+    "IntegerOU": {
+     "auc_anchor": 0.834,
+     "auc_src": 0.782,
+     "counts": {
+      "s+": 37,
+      "s-": 3731,
+      "w+": 158108,
+      "w-": 489555
+     },
+     "max_pos_w": 0.23,
+     "pos_in_no_neg_groups": 0.0
+    },
+    "Reentrancy": {
+     "auc_anchor": 0.78,
+     "auc_src": 0.598,
+     "counts": {
+      "s+": 31,
+      "s-": 0,
+      "w+": 2708,
+      "w-": 675352
+     },
+     "max_pos_w": 0.06,
+     "pos_in_no_neg_groups": 0.0
+    },
+    "TOD": {
+     "auc_anchor": 0.564,
+     "auc_src": 0.9,
+     "counts": {
+      "s+": 103,
+      "s-": 455,
+      "w+": 1394,
+      "w-": 1234
+     },
+     "max_pos_w": 0.5,
+     "pos_in_no_neg_groups": 0.7
+    },
+    "Timestamp": {
+     "auc_anchor": 0.835,
+     "auc_src": 0.579,
+     "counts": {
+      "s+": 18,
+      "s-": 909,
+      "w+": 7253,
+      "w-": 670820
+     },
+     "max_pos_w": 0.32,
+     "pos_in_no_neg_groups": 0.0
+    },
+    "UncheckedCall": {
+     "auc_anchor": 0.804,
+     "auc_src": 0.675,
+     "counts": {
+      "s+": 26,
+      "s-": 0,
+      "w+": 3315,
+      "w-": 674750
+     },
+     "max_pos_w": 0.99,
+     "pos_in_no_neg_groups": 0.0
+    },
+    "UnusedReturn": {
+     "auc_anchor": 0.615,
+     "auc_src": 0.818,
+     "counts": {
+      "s+": 48,
+      "s-": 810,
+      "w+": 9831,
+      "w-": 23348
+     },
+     "max_pos_w": 0.91,
+     "pos_in_no_neg_groups": 1.8
+    }
+   },
+   "duplicate_file_rows": 0,
+   "new_contents": 0,
+   "new_contents_regen": 6350,
+   "new_contents_regen_by_src": {
+    "ctu_aec": 445,
+    "s7_safe_pick_v1": 464,
+    "s7_safe_smartscan": 5441
+   },
+   "non_anchor_slice": 0,
+   "rows": 691065,
+   "truncated_pos": "25/196963"
+  },
+  "val": {
+   "classes": {
+    "AccessControl": {
+     "auc_anchor": 0.723,
+     "auc_src": 0.855,
+     "counts": {
+      "s+": 20,
+      "s-": 25,
+      "w+": 176,
+      "w-": 758
+     },
+     "max_pos_w": 1.0,
+     "pos_in_no_neg_groups": 76.5
+    },
+    "CallToUnknown": {
+     "auc_anchor": 0.643,
+     "auc_src": 0.608,
+     "counts": {
+      "s+": 508,
+      "s-": 304,
+      "w+": 0,
+      "w-": 326
+     },
+     "max_pos_w": 1.0,
+     "pos_in_no_neg_groups": 0.0
+    },
+    "DoS": {
+     "auc_anchor": 0.764,
+     "auc_src": 0.725,
+     "counts": {
+      "s+": 47,
+      "s-": 32,
+      "w+": 355,
+      "w-": 1044
+     },
+     "max_pos_w": 1.0,
+     "pos_in_no_neg_groups": 65.2
+    },
+    "DoSGas": {
+     "auc_anchor": 0.884,
+     "auc_src": 0.857,
+     "counts": {
+      "s+": 8,
+      "s-": 0,
+      "w+": 675,
+      "w-": 1957
+     },
+     "max_pos_w": 0.14,
+     "pos_in_no_neg_groups": 74.8
+    },
+    "IntegerOU": {
+     "auc_anchor": 0.905,
+     "auc_src": 0.969,
+     "counts": {
+      "s+": 3,
+      "s-": 42,
+      "w+": 2435,
+      "w-": 1369
+     },
+     "max_pos_w": 1.0,
+     "pos_in_no_neg_groups": 65.3
+    },
+    "Reentrancy": {
+     "auc_anchor": 0.934,
+     "auc_src": 0.914,
+     "counts": {
+      "s+": 6,
+      "s-": 32,
+      "w+": 977,
+      "w-": 420
+     },
+     "max_pos_w": 1.0,
+     "pos_in_no_neg_groups": 96.5
+    },
+    "TOD": {
+     "auc_anchor": 0.773,
+     "auc_src": 0.698,
+     "counts": {
+      "s+": 22,
+      "s-": 32,
+      "w+": 137,
+      "w-": 248
+     },
+     "max_pos_w": 1.0,
+     "pos_in_no_neg_groups": 49.7
+    },
+    "Timestamp": {
+     "auc_anchor": 0.827,
+     "auc_src": 0.866,
+     "counts": {
+      "s+": 13,
+      "s-": 53,
+      "w+": 414,
+      "w-": 1667
+     },
+     "max_pos_w": 1.0,
+     "pos_in_no_neg_groups": 87.8
+    },
+    "UncheckedCall": {
+     "auc_anchor": 0.875,
+     "auc_src": 0.797,
+     "counts": {
+      "s+": 3,
+      "s-": 0,
+      "w+": 109,
+      "w-": 594
+     },
+     "max_pos_w": 0.99,
+     "pos_in_no_neg_groups": 79.5
+    },
+    "UnusedReturn": {
+     "auc_anchor": 0.759,
+     "auc_src": 0.937,
+     "counts": {
+      "s+": 47,
+      "s-": 26,
+      "w+": 2738,
+      "w-": 2180
+     },
+     "max_pos_w": 1.0,
+     "pos_in_no_neg_groups": 84.6
+    }
+   },
+   "duplicate_file_rows": 0,
+   "new_contents": 0,
+   "new_contents_regen": 302,
+   "new_contents_regen_by_src": {
+    "ctu_aec": 42,
+    "eval_gold_v2_1216": 260
+   },
+   "non_anchor_slice": 0,
+   "rows": 36791,
+   "truncated_pos": "1/8116"
+  }
+ },
+ "unit": "slice",
+ "verdict": "PASS"
+}
