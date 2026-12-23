@@ -1,26 +1,26 @@
 {
  "cells": {
   "train": {
-   "AccessControl_neg": 672969,
-   "AccessControl_pos": 5122,
-   "CallToUnknown_neg": 679171,
-   "CallToUnknown_pos": 2817,
-   "DoSGas_neg": 644723,
-   "DoSGas_pos": 33368,
-   "DoS_neg": 658205,
-   "DoS_pos": 19886,
-   "IntegerOU_neg": 493286,
-   "IntegerOU_pos": 158145,
-   "Reentrancy_neg": 675352,
-   "Reentrancy_pos": 2739,
-   "TOD_neg": 1689,
-   "TOD_pos": 1497,
-   "Timestamp_neg": 671729,
-   "Timestamp_pos": 7271,
-   "UncheckedCall_neg": 674750,
-   "UncheckedCall_pos": 3341,
-   "UnusedReturn_neg": 24158,
-   "UnusedReturn_pos": 9879
+   "AccessControl_neg": 663588,
+   "AccessControl_pos": 5040,
+   "CallToUnknown_neg": 669752,
+   "CallToUnknown_pos": 2776,
+   "DoSGas_neg": 636165,
+   "DoSGas_pos": 32463,
+   "DoS_neg": 649119,
+   "DoS_pos": 19509,
+   "IntegerOU_neg": 485525,
+   "IntegerOU_pos": 154432,
+   "Reentrancy_neg": 665974,
+   "Reentrancy_pos": 2654,
+   "TOD_neg": 1342,
+   "TOD_pos": 1434,
+   "Timestamp_neg": 661814,
+   "Timestamp_pos": 7119,
+   "UncheckedCall_neg": 665402,
+   "UncheckedCall_pos": 3226,
+   "UnusedReturn_neg": 23017,
+   "UnusedReturn_pos": 9553
   },
   "val": {
    "AccessControl_neg": 758,
@@ -46,9 +46,8 @@
   }
  },
  "rows": {
-  "excluded_zellic_train": 1851,
-  "train": 689214,
-  "val": 36457,
-  "withheld_eval_gold_val": 334
+  "excl_evalgold_val": 2010,
+  "train": 675943,
+  "val": 36457
  }
 }
